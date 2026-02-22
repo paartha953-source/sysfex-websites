@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Workshops – SYSFEX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<img src="logo.png">
+<nav>
+<a href="index.html">Home</a>
+<a href="workshops.html">Workshops</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="section">
+<div class="card">
+<h2>Download Workshop Materials</h2>
+<a href="Power_BI_Workshop_Materials.zip" class="btn" download>Download Materials</a>
+</div>
+</section>
+
+<footer>
+<p>SYSFEX – Bharathidasan School of Management</p>
+<p>Email: bsmsysfex@gmail.com</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

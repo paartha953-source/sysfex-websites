@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact – SYSFEX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<img src="logo.png">
+<nav>
+<a href="index.html">Home</a>
+<a href="workshops.html">Workshops</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="section">
+<div class="card">
+<h2>Contact Us</h2>
+<p>Email: bsmsysfex@gmail.com</p>
+</div>
+</section>
+
+<footer>
+<p>SYSFEX – Bharathidasan School of Management</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
